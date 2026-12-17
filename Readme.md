@@ -1,16 +1,50 @@
-# Neelesh Chaturvedi's Developer Portfolio
+# NEELΞSH / DIGITAL SPACE
 
-A dynamic, eye-catching, and culturally infused portfolio website showcasing skills as a software developer, stock market enthusiast, and poet {sometimes}. Built with React, Three.js for a 3D wave background, and Framer Motion for animations, this portfolio offers a modern, interactive, and visually stunning user experience.
+<p align="center"><strong>A PORTFOLIO WHERE CODE MEETS CULTURE.</strong></p>
 
-## Features
-- **Interactive 3D Wave Background**: A mesmerizing wireframe wave using Three.js that reacts to mouse movement, symbolizing life’s ups and downs.
-- **Cultural Flair**: Features the Hindi greeting "नमस्ते" and poetic elements in Hindi, with a philosophical footer quote: "चले तो कट ही जाएगा सफ़र आहिस्ता आहिस्ता."
-- **Smooth Animations**: Uses Framer Motion for fade-in, hover, and scaling effects.
-- **Responsive Design**: Adapts seamlessly to desktops, tablets, and mobiles.
-- **Sections**: Includes introduction, skills, stock market expertise, poetry, projects, and external profiles (GitHub, LinkedIn, etc.).
+A personal portfolio exploring the overlap between software, visual experiments, language, and storytelling. The site brings together developer projects, personal interests, Hindi poetry, and interactive motion in one digital space.
 
-## Prerequisites
-- **Node.js**: Version 18.x LTS (recommended for compatibility with `react-scripts`).
-- **npm**: Comes with Node.js (verify with `npm -v`).
-- **Code Editor**: Visual Studio Code (VS Code) .
+**Live site:** https://youknowneelesh.netlify.app/
 
+## What you'll find
+
+- An interactive 3D wave background built with Three.js.
+- Motion and transition effects using Framer Motion.
+- A culturally rooted visual identity, including Hindi greetings and poetry.
+- Sections for projects, skills, interests, and external profiles.
+- Responsive layouts for desktop and mobile screens.
+
+## Technology
+
+- React
+- JavaScript
+- Three.js
+- Framer Motion
+- CSS and the project's configured frontend tooling
+
+## Run locally
+
+**Prerequisites:** Node.js and npm. The original project notes recommend Node.js 18.x; use the version compatible with the current lockfile and dependencies.
+
+```bash
+git clone https://github.com/01neelesh/youknowneelesh.git
+cd youknowneelesh
+npm install
+npm start
+```
+
+If the development command differs, check the `scripts` section of `package.json`.
+
+## Project structure
+
+- `src/` — React application source.
+- `public/` — static assets and public files.
+- `package.json` — scripts and dependency manifest.
+
+## Design note
+
+This portfolio intentionally avoids being a generic list of technologies. It treats the web as a medium for personality: a little engineering, a little Hindi, a little motion, and room for experiments.
+
+---
+
+**Explore:** [Portfolio](https://youknowneelesh.netlify.app/) · [GitHub](https://github.com/01neelesh) · [LinkedIn](https://www.linkedin.com/in/01neelesh/)
